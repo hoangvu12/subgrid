@@ -30,6 +30,10 @@ Your data stays in your browser's local storage.
 
 Plain HTML, CSS, and JavaScript. Uses Tailwind CSS for styling.
 
+## Sponsor
+
+SubGrid is sponsored by [Sandcovery](https://www.sandcovery.com).
+
 ## License
 
 MIT
